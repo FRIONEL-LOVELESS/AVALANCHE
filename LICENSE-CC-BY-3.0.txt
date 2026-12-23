@@ -1,0 +1,34 @@
+Creative Commons Attribution 3.0 Unported (CC BY 3.0)
+
+Copyright (c) 2026 Nexus Logistics
+
+Official Legal Code: https://creativecommons.org/licenses/by/3.0/legalcode
+Human-Readable Summary: https://creativecommons.org/licenses/by/3.0/
+
+Scope of License:
+This Creative Commons Attribution 3.0 Unported license applies EXCLUSIVELY to
+original editorial prose, magazine layouts, and original graphics created by
+Nexus Logistics for the AVALANCHE 13-Magazine Newsstand Hub (ISSUE NO. 1).
+Software code, HTML/CSS templates, JSON manifests, and scripts are licensed
+separately under the MIT License (see LICENSE-MIT.txt).
+
+You are free to:
+- Share — copy and redistribute the material in any medium or format
+- Adapt — remix, transform, and build upon the material for any purpose,
+  even commercially.
+
+Under the following terms:
+- Attribution — You must give appropriate credit, provide a link to the license
+  (https://creativecommons.org/licenses/by/3.0/), and indicate if changes were made.
+  You may do so in any reasonable manner, but not in any way that suggests the
+  licensor endorses you or your use.
+- No additional restrictions — You may not apply legal terms or technological
+  measures that legally restrict others from doing anything the license permits.
+
+Notices:
+- No warranties are given. The license may not give you all of the permissions
+  necessary for your intended use (for example, publicity, privacy, or moral rights).
+
+---
+THIRD-PARTY INTELLECTUAL PROPERTY EXCLUSION
+Dual-license grants (MIT for code/markup/JSON/scripts; CC BY 3.0 Unported for original Nexus Logistics editorial prose, layouts, and original graphics) apply ONLY to original material created by Nexus Logistics. All third-party trademarks, copyrights, fictional franchises, characters, logos, and institutional names—including Square Enix, Final Fantasy, The Walt Disney Company (Disney), Kingdom Hearts, Capsule Corporation, Nintendo, Meta, Apple, Microsoft, Amazon, Google / Alphabet, Oracle, Vanderbilt University, Regent University, Johns Hopkins University (JHU)—belong exclusively to their respective owners and are NOT relicensed, sponsored, affiliated with, or endorsed by Nexus Logistics.

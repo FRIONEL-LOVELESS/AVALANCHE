@@ -1,0 +1,36 @@
+# AVALANCHE 13-Magazine Newsstand Hub — ISSUE NO. 1
+
+> Independent editorial magazine ecosystem published by Nexus Logistics, organized in machine-readable formats using the WHATWG HTML Living Standard (semantic HTML5), WAI-ARIA landmarks, and Schema.org JSON-LD. (Note: No official W3C 'HTML6' Recommendation exists.)
+
+## Discovery & Licensing
+- Machine-readable catalog: `magazines-13-manifest.json`
+- Interactive Newsstand Hub: `avalanche-13mag-newsstand-hub-adsense-ready.min.html`
+- Code / HTML / CSS / JSON / Scripts license: **MIT License** (`LICENSE-MIT.txt`, https://opensource.org/license/mit)
+- Original Editorial Prose / Layouts / Graphics license: **CC BY 3.0 Unported** (`LICENSE-CC-BY-3.0.txt`, https://creativecommons.org/licenses/by/3.0/)
+- Third-Party IP Exclusion: Trademarks, fictional franchises, and institutional names (Square Enix, Final Fantasy, Disney, Kingdom Hearts, Capsule Corporation, Nintendo, Meta, Apple, Microsoft, Amazon, Google/Alphabet, Oracle, Vanderbilt University, Regent University, Johns Hopkins University) belong solely to their respective owners and are NOT relicensed.
+
+## Domain & AdSense Rules
+- AdSense (`ca-pub-3924225541112336`, `ads.txt`) is strictly restricted to `nexuslogistics.life` and `www.nexuslogistics.life` ONLY.
+- Zero ads on `nexuslogistics.space`.
+- Zero ads inside Google Drive PDFs.
+- Local-only browser shelf memory (zero tracking cookies, zero PII).
+
+## All 13 Magazines (ISSUE NO. 1)
+1. **DYNE SYSTEMS** (Architecture & Simulation) — Modular Floor Plans Built for Real Human Movement. PDF: https://drive.google.com/file/d/14P-4Sy_U-ojJmoq6J0K01qAzm9dGWPxV/view | Preview: https://drive.google.com/file/d/14P-4Sy_U-ojJmoq6J0K01qAzm9dGWPxV/preview
+2. **RATCHET SYSTEMS** (Mechanical Resilience) — Repairable Hardware That Honors Practical Stewardship. PDF: https://drive.google.com/file/d/1ccmJDh3v3wf-qbiDVrhfUjiaiUEWLK5D/view | Preview: https://drive.google.com/file/d/1ccmJDh3v3wf-qbiDVrhfUjiaiUEWLK5D/preview
+3. **OPEN MOBILE SYSTEMS** (Accessible Computing) — Calm Pure-CSS Reading for Modest Phones & E-Ink. PDF: https://drive.google.com/file/d/1GzbuG2nmy6XZBHaN7VeKSq4kgLcG3f_o/view | Preview: https://drive.google.com/file/d/1GzbuG2nmy6XZBHaN7VeKSq4kgLcG3f_o/preview
+4. **NINTENDO ROMAN** (Hardware Restraint) — Classical Proportion Inside Tight Hardware Limits. PDF: https://drive.google.com/file/d/1YJOYgGY9NPQs9OgpE3i4K34xXk-IxMsZ/view | Preview: https://drive.google.com/file/d/1YJOYgGY9NPQs9OgpE3i4K34xXk-IxMsZ/preview
+5. **THE GAME DESIGN JOURNAL** (Schema Clarity) — Separating Structured World Data From Presentation. PDF: https://drive.google.com/file/d/1GInmLhD0f_RRSlKmvhChKrpfwq84Pv2T/view | Preview: https://drive.google.com/file/d/1GInmLhD0f_RRSlKmvhChKrpfwq84Pv2T/preview
+6. **POPULAR ISSUES** (Principled Curation) — Evergreen Reader Value Beyond Outrage Algorithms. PDF: https://drive.google.com/file/d/1SsGsUCJbCdWEOr9LKkALR_m-J88OzoeD/view | Preview: https://drive.google.com/file/d/1SsGsUCJbCdWEOr9LKkALR_m-J88OzoeD/preview
+7. **ARCHIVES** (Archival Stewardship) — Immutable Backups & Honest Record-Keeping. PDF: https://drive.google.com/file/d/1POv_hZ_-qA3zV3MEXfM1ateslyuOXe7E/view | Preview: https://drive.google.com/file/d/1POv_hZ_-qA3zV3MEXfM1ateslyuOXe7E/preview
+8. **FICTIONAL AIRSHIPS** (Speculative Aeronautics) — Timber Hulls, Sky Docks & Disciplined Flight Design. PDF: https://drive.google.com/file/d/1IhgVdi5O9nX5YqqpqaVKd18BRFOMFt8z/view | Preview: https://drive.google.com/file/d/1IhgVdi5O9nX5YqqpqaVKd18BRFOMFt8z/preview
+9. **BIG TECH MUSIC CITY** (Regional Stewardship) — Cloud Campuses & Neighborly Growth in Nashville. PDF: https://drive.google.com/file/d/1sCTG9ytbz4BggWvLfgoBssjISuNApWxQ/view | Preview: https://drive.google.com/file/d/1sCTG9ytbz4BggWvLfgoBssjISuNApWxQ/preview
+10. **RELIGIOUS FREEDOM** (Liberty of Conscience) — Peaceful Coexistence & Principled Christian Trust. PDF: https://drive.google.com/file/d/1d_UX4AU-nFRrReVy0hEMUIjnoz_CEDPk/view | Preview: https://drive.google.com/file/d/1d_UX4AU-nFRrReVy0hEMUIjnoz_CEDPk/preview
+11. **CHRISTIAN ALCHEMY & MECHS** (Faith & Engineering) — Classical Symbolism Meets Repairable Mech Craft. PDF: https://drive.google.com/file/d/12cqi3HFWVJwgY3xgfHk37zFRAZ3_t4Me/view | Preview: https://drive.google.com/file/d/12cqi3HFWVJwgY3xgfHk37zFRAZ3_t4Me/preview
+12. **MECHANICAL DESIGN** (Applied Mechanics) — Vehicles, Mechs & Serviceable Dream Engineering. PDF: https://drive.google.com/file/d/1XdqANV0vBQteqhzg6fhPKYspe6-burOC/view | Preview: https://drive.google.com/file/d/1XdqANV0vBQteqhzg6fhPKYspe6-burOC/preview
+13. **ORGANIZATION XIII** (Corporate IP & Hope) — Disney Corporate Lens, Licensing & Light vs. Shadow. PDF: https://drive.google.com/file/d/11KJwoJ0sXIlRS2FMH3KNh5tIC19EHjnC/view | Preview: https://drive.google.com/file/d/11KJwoJ0sXIlRS2FMH3KNh5tIC19EHjnC/preview
+
+## Standards & Accessibility
+- Built on the WHATWG HTML Living Standard harmonized with W3C (not a fictional HTML6 spec).
+- Features Ubuntu Yaru accessible palette and 21:1 E-Ink monochrome mode (`@media (monochrome), (update: slow), (color: 0)`).
+- Independent editorial edition unaffiliated with any referenced franchise or university.
