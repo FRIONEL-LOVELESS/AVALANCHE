@@ -3,15 +3,15 @@ NEXUS MAGAZINES — ISSUE NO. 1 (GitHub Pages Deploy Bundle)
 
 3-Step GitHub Pages Deployment
 ------------------------------
-1. Create a public GitHub repository (e.g. `nexus-magazines`) and unzip all 7 files directly into the repository root (do not nest them inside a subfolder).
+1. Open the GitHub repository `frionel-loveless/avalanche` and unzip all 7 files directly into the repository root (do not nest them inside a subfolder).
 2. Commit and push to the `main` branch (or upload the extracted files directly via GitHub's "Add file > Upload files").
-3. Open Settings > Pages, set Source to "Deploy from a branch", select Branch `main` and folder `/ (root)`, and click Save. Your live site will publish at `https://YOUR_USERNAME.github.io/YOUR_REPO/`.
+3. Open Settings > Pages, set Source to "Deploy from a branch", select Branch `main` and folder `/ (root)`, and click Save. Your live site will publish at `https://frionel-loveless.github.io/avalanche/`.
 
 1-Line Blogger <iframe> Embed Snippet
 -------------------------------------
-Paste into a Blogger Post or Page (HTML view), replacing `YOUR_USERNAME` and `YOUR_REPO` with your GitHub Pages URL:
+Paste into a Blogger Post or Page (HTML view):
 
-<iframe src="https://YOUR_USERNAME.github.io/YOUR_REPO/" title="Nexus Magazines Issue No. 1" style="width:100%;height:900px;border:0;" loading="lazy" allowfullscreen></iframe>
+<iframe src="https://frionel-loveless.github.io/avalanche/" title="NEXUS MAGAZINES — Issue No. 1" style="width:100%;min-height:92vh;border:0;display:block" loading="lazy" allow="fullscreen"></iframe>
 
 Bundle Contents
 ---------------
